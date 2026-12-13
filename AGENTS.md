@@ -11,3 +11,9 @@
 - If a supplied literal path with backslash-underscore does not exist, also check the plain underscore variant and disclose a confirmed correction. Ask when intent is unclear or materially different remedies require a decision. Keep necessary questions pending without a timeout.
 - Keep development, offline checks, installation and publication separate. Do not change a live mod profile, overwrite installed mods, commit, push, upload or message anyone without authorization. Repository availability does not grant reuse or redistribution permission.
 - Report source evidence, structural checks, offline evaluator results, game/save checks and multiplayer observations separately. Update the one maintained knowledge base via [maintenance](Documentation/maintenance.md). Keep Vanilla files, private configuration, saves and disposable output out of Git.
+
+## Optional local shared tools and guidance
+
+When useful, consult [AI Agent Tools](<D:/CDesktopLink/Unterlagen/AI Agent Tools/AGENTS.md>) for general guidance, program notes and existing tools. This optional reference applies only when that local directory is accessible; it is not a prerequisite for cloud/GitHub-only chats. The project-specific instructions in this file remain unchanged.
+
+Local retained modder tools and donor analysis, when available: [import inventory](Documentation/out/modder-tools/IMPORT.md). Resolve paths via ignored `Documentation/local.json` under `retainedImports.modderTools`; these are protected reference inputs, not disposable build output or audited Vanilla contracts.
