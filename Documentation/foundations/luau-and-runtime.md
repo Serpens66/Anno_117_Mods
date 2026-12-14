@@ -4,6 +4,8 @@ Anno 117 uses [Luau](https://luau.org/) according to the [117 scripting tutorial
 
 The [loader Lua reference](https://jakobharder.github.io/anno-mod-loader/lua-scripts/) documents a `Scripts` object in `modinfo.json`: `Modules` declares module paths, `Init` runs after mod loading, `Load` on new/loaded game, `Unload` on unloading, and `Tick` on the metagame tick. A trigger action is a separate execution path. For a concrete change, establish what is available in each callback, what survives a reload, and what listeners need removing.
 
+For quest, objective, journal and tracker bindings, see the [Quest system](../vanilla/quests.md#lua-and-ui-bindings).
+
 Use `data/script/types/system.lua`, `events.lua` and `types/generated/rdgs/` as an API map, then read real calls in `core/`, `modules/`, `content/` and `version/`. Generated functions with empty bodies establish declarations, not working implementations or peer semantics. For example, `system.lua` annotates `await`, and `core/scriptsystem.lua` uses it with game futures; `events.lua` distinguishes session load/enter and metagame unload. Avoid assuming 1800 `ts` objects, event wiring, timing and synchronous reads behave the same. In particular the stub for `GetSessionGameObject` lives in `cmetagameobjectmanagerluabindings.lua`; confirm the actual global owner rather than copying a workspace comment.
 
 ## Vanilla Lua source map

@@ -5,6 +5,7 @@ Scope is the unmodified game's files, native data contracts, source provenance a
 | Topic | Read |
 | --- | --- |
 | Audit current native targets, defaults and consumers | [Vanilla research](research.md) |
+| Trace quests, decision graphs, contracts and their start paths | [Quest system](quests.md) |
 | Inspect the original source receipt | [3.0 baseline](baseline.json) |
 | Compare 1800 and 117 native contracts | [Native comparison](anno-1800-comparison.md) |
 | Review official game changes and public tool history | [Changes](changelogs.md) |
