@@ -30,6 +30,8 @@ Resolve the tool and interpreter via optional `fileDBReaderPath` / `infoTipInter
 
 InfoTip500664 (SideNotificationInfoTip) contains ElementType25 and TextId -6902128858514781674. That ID was not found in any of the 12 inspected language text exports; no dynamic-text semantics are inferred. The static AutosaveLimit_InfoTip25345 remains distinguishable. In installed config.rda, 154 explicit SideNotification instances (standalone NotificationType and inline ActionNotification/Notification, excluding other notification templates) comprise 140 inherited Infotip values and 14 explicit zeros; there is no explicit nonzero override. The inherited default is 500664. This counts declarations, not runtime deliveries or every derived asset.
 
+On 2026-12-18, FileDBReader 3.0.3 regenerated the local inspection XML from the PC 3.0.2 binary using compression version 2 and the same interpreter name. The binary matched its RDA manifest SHA-256 `8a2e240d5a921c9fd68ff2138c7ae8e4da0fec0bef911576c42eeac433acd47b`. The updated XML parses as `Content` with 1,072 `InfoTipData` entries and has SHA-256 `5730ab3cf73beeff7568e4d14e7c92136969df2fa16d95dc3d5f8e973775886f`. FileDBReader still reports interpreter warnings, including duplicate node selections.
+
 ### SideNotification hover status (2026-11-12)
 
 The hover experiments, user runtime observations and resulting inference were recorded while developing Serp's Cheat Keybinds. Their tested scope and current package status are maintained with the mod documentation. [Serp's notification observations](../mods/notification-observations.md)
