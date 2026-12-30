@@ -21,6 +21,8 @@ When patching XML, read [basic operations](https://jakobharder.github.io/anno-mo
 
 Keep nested packages visible in a compatibility review. According to the [patch review](../vanilla/changelogs.md), 2.0 blocks multiplayer start on mismatched mod versions/setups, and 3.0 adds comparison of sub-mods. Compare IDs, versions and actual contents on every client. A path match or matching parent ModID alone is insufficient. See the [workspace duplicates](../mods/workspace.md).
 
+For selector tests, list ordering and binary InfoTip comparison limits, see [SharedMods methods](../reference/sources.md#methods-from-sharedmods).
+
 ## Phoenix HUD compatibility
 
 Anno 117 HUD scenes and widgets under `data/ui/studio/generated/` are binary Phoenix resources. The published loader reference documents no additive patch type or XML sidecar for `PHXSC` or `PHXWI`. The InfoTip `export.bin.xml` mechanism handles a specific separate resource. The local Anno Toolbox 0.2.0 guide (`docs/mod-diff.md`) treats ordinary same-path files as a whole-file collision and describes the later file as taking precedence. `Dependencies.LoadAfter` can order a compatibility package's resolved replacement. A two-mod same-path precedence test in the installed game remains open. [Loader reference](https://jakobharder.github.io/anno-mod-loader/changes-117/) · [InfoTip patch contract](https://jakobharder.github.io/anno-mod-loader/infotips/) · [Load order](https://jakobharder.github.io/anno-mod-loader/loading-order/) · [Anno Toolbox](https://github.com/SunnyM00n/anno-toolbox)

@@ -8,6 +8,8 @@ For quest, objective, journal and tracker bindings, see the [Quest system](../va
 
 Use `data/script/types/system.lua`, `events.lua` and `types/generated/rdgs/` as an API map, then read real calls in `core/`, `modules/`, `content/` and `version/`. Generated functions with empty bodies establish declarations, not working implementations or peer semantics. For example, `system.lua` annotates `await`, and `core/scriptsystem.lua` uses it with game futures; `events.lua` distinguishes session load/enter and metagame unload. Avoid assuming 1800 `ts` objects, event wiring, timing and synchronous reads behave the same. In particular the stub for `GetSessionGameObject` lives in `cmetagameobjectmanagerluabindings.lua`; confirm the actual global owner rather than copying a workspace comment.
 
+The [117 Lua and enum indexes](../reference/sources.md#anno-117-references) help locate declarations. Use the [SharedMods Coop checklist](../reference/sources.md#methods-from-sharedmods) to plan peer and reload tests.
+
 ## Vanilla Lua source map
 
 The Lua source root is `<vanillaPath>/data/script/`, resolved through ignored `Documentation/local.json`. Verify the relevant files against the current extraction manifest before using their declarations or consumers.

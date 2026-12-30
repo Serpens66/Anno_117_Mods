@@ -2,6 +2,12 @@
 
 The extractor and workspace inventory support native research and general repository inspection. The GUID ownership scanner and Cheat Keybinds checker below apply to Serp's packages. [Vanilla sources](../vanilla/README.md) · [Serp mod evidence](../mods/README.md)
 
+## Additional research tools
+
+Use the [117 indexes and SharedMods methods](../reference/sources.md#research-leads-from-the-anno-1800-workspace) for Lua, Phoenix, FileDB, tooltip searches, graphics and patch comparisons.
+
+For private imports, resolve `retainedImports.modderTools.guide` and `retainedImports.modderTools.sharedAnnoTools` from local configuration when present. Read the latter directory's `IMPORT.md` before using its tools. Under `tools/anno117/rda/`, the descriptor probe, aggregate and checks scripts are exploratory references for archive research. `tools/FileDbDiff/` contains comparison tools. Check the specific FileDB version and dependencies first. Some projects lack required build inputs. Preserve these files under `out/` during cleanup.
+
 ## Serp mod GUID allocation inventory
 
 Run `python Documentation/tools/inventory_guid_allocations.py --check` before allocating new IDs. The maintained [register](../mods/guid-allocations.md) records Serp's inclusive 1500000000-1500010000 range, package owners, variants, reference-only holds and known historical collisions. After reviewing allocations, regenerate with `--write` and recheck. Default invocation is read-only. The Cheat Keybinds block 1500001200-1500001299 is reserved to that ModID; new foreign use or unexpected same-namespace ownership conflicts fail the check.
